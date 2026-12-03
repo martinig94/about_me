@@ -33,7 +33,7 @@ As a dedicated engineer and data scientist at the United Nations, I have consist
 Motivated by a lifelong passion for basketball, I am now pursuing a career transition into basketball analytics and coaching, actively studying
 and refining my knowledge of the game. I hold a particular interest in the intersection between statistics, match analysis and coaching.
 ---  
-[Download my Basketball CV (PDF)](/about_me/assets/cv_basketball.pdf){:download="Giulia_Martini_CV_basketball.pdf"}
+[Download my CV (PDF)](/about_me/assets/cv.pdf){:download="Giulia_Martini_CV.pdf"}
 
 
 # Basketball Experience — Coaching
